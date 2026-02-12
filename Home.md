@@ -9,4 +9,8 @@
 
 ## [点击查看串口接收代码](https://github.com/rzy4080-hash/FPGA_UART/blob/main/USART_RX_MAX/USART_RX_MAX.srcs/sources_1/new/USART_RX.v)
 
-###
+###使用说明：
+### rx_data：在使能接受时，里面保存的时上一次接收完成的结果，仅当一轮接收完成后更新。在不处于使能接收状态时则全部为零。
+### rx_en：使能时可接收。失能接收时输出数据为零。
+### rx_idle：是否处于空闲状态，在接收正在进行时失能，在接收间隔时使能。
+###  rx_ready：单次接收完成时，发送一个时钟周期的脉冲。
